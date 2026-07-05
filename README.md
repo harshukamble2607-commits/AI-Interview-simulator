@@ -1,28 +1,132 @@
-# AI Interview Simulator with Camera Analysis
+# 🚀 AI Interview Simulator with Real-Time Behavioral Analytics
 
-An AI-powered mock interview platform that simulates real interview experiences using Artificial Intelligence and real-time camera analysis. The application evaluates both the quality of interview answers and the candidate's non-verbal communication, helping users improve their interview performance.
+> **An AI-powered mock interview platform that evaluates both technical responses and non-verbal communication using Large Language Models (LLMs) and Computer Vision.**
 
----
-
-## Project Overview
-
-The AI Interview Simulator is a Final Year Project designed to provide students and job seekers with an interactive interview practice environment.
-
-The platform can:
-
-* Generate interview questions using AI
-* Conduct mock interviews
-* Analyze spoken answers
-* Evaluate answer quality using an LLM
-* Analyze facial expressions, eye contact, and head posture using MediaPipe
-* Generate detailed interview reports
-* Track interview history and progress
+This project is as 3rd Year Computer Science capstone built to simulate modern AI-assisted interviews used by technology companies. It provides candidates with realistic interview practice, personalized feedback, and behavioral analytics to help them improve interview performance.
 
 ---
 
-## Tech Stack
+## 📖 Overview
 
-### Frontend
+Traditional mock interviews usually focus only on the correctness of answers. Modern hiring processes, however, also evaluate communication, confidence, eye contact, and overall presentation.
+
+The AI Interview Simulator recreates this experience by combining:
+
+* 🤖 AI-generated interview questions
+* 🎙️ Speech-to-text transcription
+* 🧠 LLM-based answer evaluation
+* 📷 Real-time camera analysis
+* 📊 Performance reports and analytics
+
+The platform acts as an intelligent interview coach rather than a simple chatbot.
+
+---
+
+# 🎯 Problem Statement
+
+Many students struggle during technical and HR interviews because they receive little or no objective feedback after practicing.
+
+Common challenges include:
+
+* Lack of realistic interview practice
+* No interviewer to evaluate responses
+* Poor awareness of body language
+* Weak communication structure
+* Limited insight into strengths and weaknesses
+
+---
+
+# 💡 Solution
+
+The platform simulates a real interview by combining conversational AI with real-time behavioral analysis.
+
+During an interview, the system:
+
+1. Generates interview questions using AI.
+2. Records spoken responses.
+3. Converts speech into text.
+4. Evaluates answers using an LLM.
+5. Tracks eye contact, head movement, and posture using MediaPipe.
+6. Generates a detailed performance report with actionable suggestions.
+
+---
+
+# ✨ Key Features
+
+## 🎤 AI Interview Engine
+
+* AI-generated interview questions
+* Technical, HR, and behavioral interview modes
+* Dynamic follow-up questions
+* Difficulty-based interview sessions
+
+---
+
+## 🧠 AI Evaluation
+
+* Semantic answer evaluation
+* Technical correctness scoring
+* Communication assessment
+* Personalized improvement suggestions
+
+---
+
+## 📷 Real-Time Behavioral Analysis
+
+* Face detection
+* Eye-contact tracking
+* Head pose estimation
+* Posture monitoring
+* Attention analysis
+* Confidence indicators
+
+---
+
+## 📊 Performance Dashboard
+
+* Interview history
+* Overall score
+* AI feedback
+* Behavioral analytics
+* Progress tracking
+
+---
+
+# 🏗️ System Architecture
+
+```text
+                 User
+                    │
+                    ▼
+            React Frontend
+                    │
+                    ▼
+           Express REST API
+          ┌─────────┴─────────┐
+          │                   │
+          ▼                   ▼
+      MongoDB            LLM API
+                              │
+                              ▼
+                     AI Answer Evaluation
+
+Web Camera
+     │
+     ▼
+MediaPipe Vision
+     │
+     ▼
+Behavior Analysis
+     │
+     ▼
+Comprehensive Interview Report
+```
+
+---
+
+# ⚙️ Tech Stack
+
+## Frontend
 
 * React
 * Vite
@@ -30,149 +134,234 @@ The platform can:
 * React Router
 * Axios
 
-### Backend
+## Backend
 
 * Node.js
 * Express.js
 * JWT Authentication
 
-### Database
+## Database
 
 * MongoDB
 * Mongoose
 
-### AI
+## Artificial Intelligence
 
-* LLM API (OpenAI/Gemini or equivalent)
+* OpenAI / Google Gemini API
+* Prompt Engineering
 
-### Computer Vision
+## Computer Vision
 
-* MediaPipe
-* Web Camera API
+* MediaPipe Face Mesh
+* Iris Tracking
+* Head Pose Estimation
 
 ---
 
-## Planned Features
+# 📂 Project Structure
 
-### Phase 1 – MVP
+```text
+ai-interview-simulator/
 
-* User Authentication
-* Dashboard
-* Interview Category Selection
-* AI Question Generation
-* Speech-to-Text
-* AI Answer Evaluation
-* Interview Report
+client/
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── features/
+│   ├── hooks/
+│   ├── pages/
+│   ├── routes/
+│   ├── services/
+│   ├── styles/
+│   ├── utils/
+│   ├── App.jsx
+│   └── main.jsx
+│
+server/
+│
+├── config/
+├── controllers/
+├── middleware/
+├── models/
+├── routes/
+├── services/
+├── utils/
+├── app.js
+└── server.js
+│
+docs/
+README.md
+```
 
-### Phase 2 – Camera Analysis
+---
 
-* Face Detection
-* Eye Contact Tracking
-* Head Pose Estimation
-* Confidence Indicators
-* Attention Monitoring
+# 🔄 Application Workflow
 
-### Phase 3 – Advanced AI
+```text
+User Login
+      │
+      ▼
+Select Interview Type
+      │
+      ▼
+AI Generates Question
+      │
+      ▼
+User Answers
+      │
+      ├──────────────► Speech-to-Text
+      │
+      └──────────────► Camera Analysis
+                        │
+                        ▼
+                 MediaPipe Processing
+                        │
+                        ▼
+             Behavioral Feature Extraction
+                        │
+                        ▼
+             AI Evaluation & Scoring
+                        │
+                        ▼
+          Comprehensive Interview Report
+```
 
-* Resume-Based Interviews
-* HR Interviews
-* Technical Interviews
-* Follow-up Questions
-* Difficulty Levels
+---
 
-### Phase 4 – Enhancements
+# 🛣️ Development Roadmap
 
-* Interview History
-* Performance Analytics
-* PDF Report Generation
-* Company-Specific Interview Mode
+## ✅ Phase 1 — Foundation
+
+* Project setup
+* React application
+* Express backend
+* Authentication
+* Database integration
+
+---
+
+## 🚧 Phase 2 — Core Interview Engine
+
+* AI question generation
+* Speech-to-text pipeline
+* AI answer evaluation
+* Interview scorecard
+
+---
+
+## 🚧 Phase 3 — Behavioral Analytics
+
+* Webcam integration
+* Face tracking
+* Eye-contact analysis
+* Head pose estimation
+* Confidence indicators
+
+---
+
+## 📅 Phase 4 — Advanced Features
+
+* Resume-based interviews
+* Company-specific interview modes
+* Coding interviews
+* PDF report generation
+* Progress analytics
 * Leaderboard
 
 ---
 
-## Project Structure
+# 📈 Future Enhancements
 
-```text
-ai-interview-simulator/
-│
-├── client/          # React Frontend
-├── server/          # Express Backend
-├── docs/            # Documentation
-├── README.md
-└── .gitignore
+* Docker support
+* CI/CD pipeline
+* Role-based dashboards
+* Redis caching
+* WebSocket-based live interviews
+* Multi-language support
+* Mobile responsiveness
+* Admin analytics portal
+
+---
+
+# 🚀 Installation
+
+```bash
+git clone <repository-url>
+
+cd ai-interview-simulator
+
+cd client
+npm install
+
+cd ../server
+npm install
 ```
 
 ---
 
-## High-Level Architecture
+# 🔑 Environment Variables
 
-```text
-                 User
-                   │
-                   ▼
-          React Frontend
-                   │
-                   ▼
-          Express REST API
-           │             │
-           ▼             ▼
-       MongoDB       LLM API
-                         │
-                         ▼
-                 AI Evaluation
-
-Web Camera
-     │
-     ▼
- MediaPipe
-     │
-     ▼
- Behavior Analysis
-     │
-     ▼
- Final Interview Report
+```env
+MONGODB_URI=
+JWT_SECRET=
+LLM_API_KEY=
 ```
 
 ---
 
-## Development Roadmap
+# 📸 Screenshots
 
-* Project Setup
-* Frontend Development
-* Backend API Development
-* Authentication
-* Database Integration
+Screenshots and demo GIFs will be added as development progresses.
+
+---
+
+# 🎥 Demo
+
+A complete demonstration video will be included after the MVP is completed.
+
+---
+
+# 🎯 Learning Objectives
+
+This project demonstrates practical implementation of:
+
+* Full-Stack Web Development
+* REST API Design
+* Authentication & Authorization
+* React Architecture
+* Database Design
 * AI Integration
-* Camera Analysis
-* Report Generation
-* Testing
-* Deployment
+* Computer Vision
+* Real-Time Analytics
+* Clean Code Principles
+* Software Engineering Best Practices
 
 ---
 
-## Goals
-
-* Provide realistic AI-powered interview practice
-* Improve communication skills
-* Analyze verbal and non-verbal performance
-* Help students prepare for campus placements and technical interviews
-
----
-
-## Current Status
-
-🚧 Project is under active development.
-
----
-
-## Contributors
+# 👨‍💻 Developed By
 
 **Harshvardhan Kamble**
 
-Final Year Computer Science Student
+Final Year Computer Science Engineering Student
+
+**Areas of Interest**
+
+* Full-Stack Development
+* Artificial Intelligence
+* Machine Learning
+* Product Engineering
+* Software Architecture
 
 ---
 
-## License
+# 📄 License
 
-This project is developed for educational purposes as a Final Year Project.
+This project is developed as a Final Year Capstone Project for academic and learning purposes.
+
+---
+
+## ⭐ Acknowledgements
+
+Special thanks to the open-source community and the creators of React, Node.js, MongoDB, MediaPipe, and modern LLM technologies for enabling developers to build intelligent applications.
