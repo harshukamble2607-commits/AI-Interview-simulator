@@ -358,7 +358,7 @@ Final Year Computer Science Engineering Student
 
 # 📄 License
 
-This project is developed as a Final Year Capstone Project for academic and learning purposes.
+This project is developed as a 3rd Year Capstone Project for academic and learning purposes.
 
 ---
 
